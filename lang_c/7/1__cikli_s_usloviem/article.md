@@ -703,7 +703,7 @@ int main(void)
         int age;
         
         do {
-                printf("Enter your age (number between %d and %d: ", 
+                printf("Enter your age (number between %d and %d): ", 
                        CORRECT_MIN_AGE, 
                        CORRECT_MAX_AGE);
                 scanf("%d", &age);
@@ -729,7 +729,7 @@ int main(void)
         int age = 0, need_input_age = 1;
         
         while (need_input_age) {
-                printf("Enter your age (number between %d and %d: ", 
+                printf("Enter your age (number between %d and %d): ", 
                        CORRECT_MIN_AGE, 
                        CORRECT_MAX_AGE);
                 scanf("%d", &age);
